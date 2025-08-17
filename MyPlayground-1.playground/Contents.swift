@@ -44,6 +44,4 @@ repeat {
 
 
 
-for chch in greeting{
-    print(chch)
-}
+
